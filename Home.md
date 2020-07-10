@@ -7,29 +7,33 @@ This library intends to return MongoDB JSON Object as a response. Strong point -
 
 ## How to use
 
-`const mrc = require('mongo_recursive_camelcase');`
+```
+const mrc = require('mongo_recursive_camelcase');
 
-`let returnObject = {`
-    `"_id": "123",`
-    `"first_name": "user1"`
-    `"new_user": {`
-        `"_id": "345",`
-        `"first_name": "user2"`
-    `}`
-`}`
+let returnObject = {`
+    "_id": "123",`
+    "first_name": "user1"
+    "new_user": {
+        `"_id": "345",
+        "first_name": "user2"
+    }
+}
+```
 
 ### For an object
-mrc.mongoCamel(returnObject);
+`mrc.mongoCamel(returnObject);`
 
 Result
-`{`
-    `"id": "123",`
-    `"firstName": "user1"`
-    `"newUser": {`
-        `"id": "345",`
-        `"firstName": "user2"`
-     `}`
-`}`
+```
+{
+    "id": "123",
+    "firstName": "user1"
+    "newUser": {
+        "id": "345",
+        "firstName": "user2"
+    }
+}
+```
 
 ### For a single string
 `let stringItem = "_id_hello" mrc.mongoCamelString(stringItem);`
