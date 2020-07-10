@@ -21,9 +21,10 @@ let returnObject = {`
 ```
 
 ### For an object
+
 `mrc.mongoCamel(returnObject);`
 
-Result
+###Result
 ```
 {
     "id": "123",
@@ -38,5 +39,6 @@ Result
 ### For a single string
 `let stringItem = "_id_hello" mrc.mongoCamelString(stringItem);`
 
-Result
+###Result
+
 `stringItem = idHello;`
